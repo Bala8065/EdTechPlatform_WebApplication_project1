@@ -1,0 +1,5 @@
+BASE_URL = "https://www.guvi.in"
+VALID_EMAIL = "testpur20@gmail.com"
+VALID_PASSWORD = "Test@123"
+INVALID_EMAIL = "invalid@example.com"
+INVALID_PASSWORD = "wrongpassword"
